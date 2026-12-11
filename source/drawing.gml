@@ -298,8 +298,8 @@
     draw_sprite_general(
         argument0,floor(argument1),
         argument2,argument3,argument4,argument5,
-        argument6+pivot_pos_x(offx,offy,argument10),
-        argument7+pivot_pos_y(offx,offy,argument10),
+        argument6+pivot_pos_x(offx,offy,argument10)*argument8,
+        argument7+pivot_pos_y(offx,offy,argument10)*argument9,
         argument8,argument9,argument10,
         argument11,argument11,argument11,argument11,argument12
     )    
