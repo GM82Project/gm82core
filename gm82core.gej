@@ -3,7 +3,7 @@
 	"folder": "gm82",
 	"version": "1.6.1",
 	"author": "renex, Floogle, Lovey01, cam900, Adamcake, Yal, Verve",
-	"date": "07/11/2026",
+	"date": "22/12/2026",
 	"license": "Free to use, also for commercial games.",
 	"description": "Part of the standard Game Maker 8.2 distribution. This extension package contains a vast number of helper functions, and some newer functions introduced in GM:Studio. This extension is also required for using the other GM 8.2 extensions.",
 	"helpfile": "",
@@ -3003,6 +3003,86 @@
 					"name": "__gm82core_compiler",
 					"value": "object_add()",
 					"hidden": true
+				},
+				{
+					"name": "ev_outside_view0",
+					"value": "40",
+					"hidden": false
+				},
+				{
+					"name": "ev_outside_view1",
+					"value": "41",
+					"hidden": false
+				},
+				{
+					"name": "ev_outside_view2",
+					"value": "42",
+					"hidden": false
+				},
+				{
+					"name": "ev_outside_view3",
+					"value": "43",
+					"hidden": false
+				},
+				{
+					"name": "ev_outside_view4",
+					"value": "44",
+					"hidden": false
+				},
+				{
+					"name": "ev_outside_view5",
+					"value": "45",
+					"hidden": false
+				},
+				{
+					"name": "ev_outside_view6",
+					"value": "46",
+					"hidden": false
+				},
+				{
+					"name": "ev_outside_view7",
+					"value": "47",
+					"hidden": false
+				},
+				{
+					"name": "ev_boundary_view0",
+					"value": "50",
+					"hidden": false
+				},
+				{
+					"name": "ev_boundary_view1",
+					"value": "51",
+					"hidden": false
+				},
+				{
+					"name": "ev_boundary_view2",
+					"value": "52",
+					"hidden": false
+				},
+				{
+					"name": "ev_boundary_view3",
+					"value": "53",
+					"hidden": false
+				},
+				{
+					"name": "ev_boundary_view4",
+					"value": "54",
+					"hidden": false
+				},
+				{
+					"name": "ev_boundary_view5",
+					"value": "55",
+					"hidden": false
+				},
+				{
+					"name": "ev_boundary_view6",
+					"value": "56",
+					"hidden": false
+				},
+				{
+					"name": "ev_boundary_view7",
+					"value": "57",
+					"hidden": false
 				}
 			]
 		},
