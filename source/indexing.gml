@@ -1,3 +1,85 @@
+#define sprite_get_count
+    ///sprite_get_count()
+    //Returns the number of sprites in the project.
+    //Keep in mind that new sprites created after the first search are not counted.
+    
+    if (__gm82core_index_sprites==noone) sprite_find("")
+    return ds_map_size(__gm82core_index_sprites)
+    
+
+#define sound_get_count
+    ///sound_get_count()
+    //Returns the number of sounds in the project.
+    //Keep in mind that new sounds created after the first search are not counted.
+    
+    if (__gm82core_index_sounds==noone) sound_find("")
+    
+    if (extension_detect("dsound")) {
+        //hello, gm82dsound
+        return ds_map_size(__dsound_map)
+    } else if (extension_detect("sound")) {
+        //hello, gm82snd
+        show_error("Sorry, sound_get_count is not supported when using 8.2 Sound.",1)
+        return noone
+    }
+    
+    return ds_map_size(__gm82core_index_sounds)
+    
+
+#define background_get_count
+    ///background_get_count()
+    //Returns the number of backgrounds in the project.
+    //Keep in mind that new backgrounds created after the first search are not counted.
+    
+    if (__gm82core_index_backgrounds==noone) background_find("")
+    return ds_map_size(__gm82core_index_backgrounds)
+    
+
+#define path_get_count
+    ///path_get_count()
+    //Returns the number of paths in the project.
+    //Keep in mind that new paths created after the first search are not counted.
+    
+    if (__gm82core_index_paths==noone) path_find("")
+    return ds_map_size(__gm82core_index_paths)
+    
+
+#define font_get_count
+    ///font_get_count()
+    //Returns the number of fonts in the project.
+    //Keep in mind that new fonts created after the first search are not counted.
+    
+    if (__gm82core_index_fonts==noone) font_find("")
+    return ds_map_size(__gm82core_index_fonts)
+
+
+#define timeline_get_count
+    ///timeline_get_count()
+    //Returns the number of timelines in the project.
+    //Keep in mind that new timelines created after the first search are not counted.
+    
+    if (__gm82core_index_timelines==noone) timeline_find("")
+    return ds_map_size(__gm82core_index_timelines)
+    
+
+#define object_get_count
+    ///object_get_count()
+    //Returns the number of objects in the project.
+    //Keep in mind that new objects created after the first search are not counted.
+    
+    if (__gm82core_index_objects==noone) object_find("")
+    return ds_map_size(__gm82core_index_objects)
+    
+
+#define room_get_count
+    ///room_get_count()
+    //Returns the number of rooms in the project.
+    //Keep in mind that new rooms created after the first search are not counted.
+    
+    if (__gm82core_index_rooms==noone) room_find("")
+    return ds_map_size(__gm82core_index_rooms)
+    
+
 #define sprite_find
     ///sprite_find(name)
     //name: Name of the sprite to find.
@@ -21,8 +103,7 @@
     //returns: sound id, or noone
     //Finds a sound by its name. if the sound doesn't exist, noone is returned.
     //The first time this function is called, extra time is spent building an index, and subsequent calls are much faster.
-    //Note: if the 8.2 Sound extension is present, it is always fast and returns an empty string on failed search.
-    //Additionally, if the DirectSound extension is present, it is always fast.
+    //Note: if the 8.2 Sound/DirectSound extensions are present, it is always fast and returns an empty string on failed search.
     var __l,__i;
     
     if (extension_detect("dsound")) {
@@ -135,6 +216,7 @@
     if (ds_map_exists(__gm82core_index_objects,argument0)) return ds_map_find_value(__gm82core_index_objects,argument0)
     return noone
 
+
 #define room_find
     ///room_find(name)
     //name: Name of the room to find.
@@ -151,3 +233,5 @@
     }
     if (ds_map_exists(__gm82core_index_rooms,argument0)) return ds_map_find_value(__gm82core_index_rooms,argument0)
     return noone
+//
+//

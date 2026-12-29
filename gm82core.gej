@@ -3,7 +3,7 @@
 	"folder": "gm82",
 	"version": "1.6.1",
 	"author": "renex, Floogle, Lovey01, cam900, Adamcake, Yal, Verve",
-	"date": "22/12/2026",
+	"date": "29/12/2026",
 	"license": "Free to use, also for commercial games.",
 	"description": "Part of the standard Game Maker 8.2 distribution. This extension package contains a vast number of helper functions, and some newer functions introduced in GM:Studio. This extension is also required for using the other GM 8.2 extensions.",
 	"helpfile": "",
@@ -3127,6 +3127,15 @@
 					"returntype": 2
 				},
 				{
+					"name": "background_get_count",
+					"extname": "",
+					"calltype": 2,
+					"helpline": "background_get_count()",
+					"hidden": false,
+					"argtypes": [],
+					"returntype": 2
+				},
+				{
 					"name": "font_find",
 					"extname": "",
 					"calltype": 2,
@@ -3135,6 +3144,15 @@
 					"argtypes": [
 						2
 					],
+					"returntype": 2
+				},
+				{
+					"name": "font_get_count",
+					"extname": "",
+					"calltype": 2,
+					"helpline": "font_get_count()",
+					"hidden": false,
+					"argtypes": [],
 					"returntype": 2
 				},
 				{
@@ -3149,6 +3167,15 @@
 					"returntype": 2
 				},
 				{
+					"name": "object_get_count",
+					"extname": "",
+					"calltype": 2,
+					"helpline": "object_get_count()",
+					"hidden": false,
+					"argtypes": [],
+					"returntype": 2
+				},
+				{
 					"name": "path_find",
 					"extname": "",
 					"calltype": 2,
@@ -3157,6 +3184,15 @@
 					"argtypes": [
 						2
 					],
+					"returntype": 2
+				},
+				{
+					"name": "path_get_count",
+					"extname": "",
+					"calltype": 2,
+					"helpline": "path_get_count()",
+					"hidden": false,
+					"argtypes": [],
 					"returntype": 2
 				},
 				{
@@ -3171,6 +3207,15 @@
 					"returntype": 2
 				},
 				{
+					"name": "room_get_count",
+					"extname": "",
+					"calltype": 2,
+					"helpline": "room_get_count()",
+					"hidden": false,
+					"argtypes": [],
+					"returntype": 2
+				},
+				{
 					"name": "sound_find",
 					"extname": "",
 					"calltype": 2,
@@ -3182,10 +3227,68 @@
 					"returntype": 2
 				},
 				{
+					"name": "sound_get_count",
+					"extname": "",
+					"calltype": 2,
+					"helpline": "sound_get_count()",
+					"hidden": false,
+					"argtypes": [],
+					"returntype": 2
+				},
+				{
 					"name": "sprite_find",
 					"extname": "",
 					"calltype": 2,
 					"helpline": "sprite_find(name)",
+					"hidden": false,
+					"argtypes": [
+						2
+					],
+					"returntype": 2
+				},
+				{
+					"name": "sprite_get_count",
+					"extname": "",
+					"calltype": 2,
+					"helpline": "sprite_get_count()",
+					"hidden": false,
+					"argtypes": [],
+					"returntype": 2
+				},
+				{
+					"name": "sprite_get_first",
+					"extname": "",
+					"calltype": 2,
+					"helpline": "sprite_get_first()",
+					"hidden": false,
+					"argtypes": null,
+					"returntype": 2
+				},
+				{
+					"name": "sprite_get_last",
+					"extname": "",
+					"calltype": 2,
+					"helpline": "sprite_get_last()",
+					"hidden": false,
+					"argtypes": [],
+					"returntype": 2
+				},
+				{
+					"name": "sprite_get_next",
+					"extname": "",
+					"calltype": 2,
+					"helpline": "sprite_get_next(sprite)",
+					"hidden": false,
+					"argtypes": [
+						2
+					],
+					"returntype": 2
+				},
+				{
+					"name": "sprite_get_previous",
+					"extname": "",
+					"calltype": 2,
+					"helpline": "sprite_get_previous(sprite)",
 					"hidden": false,
 					"argtypes": [
 						2
@@ -3201,6 +3304,15 @@
 					"argtypes": [
 						2
 					],
+					"returntype": 2
+				},
+				{
+					"name": "timeline_get_count",
+					"extname": "",
+					"calltype": 2,
+					"helpline": "timeline_get_count()",
+					"hidden": false,
+					"argtypes": [],
 					"returntype": 2
 				}
 			],
